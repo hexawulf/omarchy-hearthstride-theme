@@ -2,15 +2,15 @@
 
 # Hearthstride — 爐塔牧歌
 
-A dark [Omarchy Linux](https://omarchy.org/) 4.6 theme built from a weathered teal and glowing amber pasture scene. It ships native `colors.toml` support, two wallpaper variants, a walk-in intro and animated loop, a standalone [Ghostty](https://ghostty.org/) theme, and a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite.
+A light [Omarchy Linux](https://omarchy.org/) 4.6 theme built from a summer pasture with weathered teal towers and glowing furnaces. It ships native `colors.toml` support, two wallpaper variants, a walk-in intro and animated loop, a standalone [Ghostty](https://ghostty.org/) theme, and a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite.
 
-[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E88B4D?style=flat-square&labelColor=111A19)](https://omarchy.org/)
-[![Dark Mode](https://img.shields.io/badge/Mode-Dark-70B4B8?style=flat-square&labelColor=111A19)](#color-palette)
-[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-8EB36C?style=flat-square&labelColor=111A19)](#color-palette)
-[![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-6FA3D4?style=flat-square&labelColor=111A19)](#ghostty-theme)
-[![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-D9BA63?style=flat-square&labelColor=111A19)](#fastfetch-layout)
-[![Walk-In Intro & Loop](https://img.shields.io/badge/Wallpaper-Walk--In%20%26%20Loop-D9715B?style=flat-square&labelColor=111A19)](#animated-intro-loop-and-wallpapers)
-[![MIT License](https://img.shields.io/badge/License-MIT-8EA49E?style=flat-square&labelColor=111A19)](LICENSE)
+[![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-96400F?style=flat-square&labelColor=1F2B29)](https://omarchy.org/)
+[![Light Mode](https://img.shields.io/badge/Mode-Light-145861?style=flat-square&labelColor=1F2B29)](#color-palette)
+[![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-2D6D31?style=flat-square&labelColor=1F2B29)](#color-palette)
+[![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-2357AE?style=flat-square&labelColor=1F2B29)](#ghostty-theme)
+[![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-6C4100?style=flat-square&labelColor=1F2B29)](#fastfetch-layout)
+[![Walk-In Intro & Loop](https://img.shields.io/badge/Wallpaper-Walk--In%20%26%20Loop-842341?style=flat-square&labelColor=1F2B29)](#animated-intro-loop-and-wallpapers)
+[![MIT License](https://img.shields.io/badge/License-MIT-4C5E59?style=flat-square&labelColor=1F2B29)](LICENSE)
 
 </div>
 
@@ -65,64 +65,65 @@ The switch works for every Omarchy theme with an animated wallpaper. It stays se
 
 ## Color palette
 
-Every color comes from regional pixel samples of `backgrounds/01-hearthstride.jpeg` and stays balanced on `backgrounds/02-hearthstride-no-robot.jpeg`. The dark spruce-slate canvas (`#16201F`, `OKLCH L=0.234`) replaces flat black with the deep shadow tone of the conifer ridge and oxidized steel plating.
+The surfaces, ink, and accent come from pixels in `backgrounds/01-hearthstride.jpeg`. They also match `backgrounds/02-hearthstride-no-robot.jpeg`. The canvas (`#E4E8E2`, `OKLCH L=0.926`) is the color of the low clouds over the ridge. It keeps the daylight of the scene without the glare of pure white.
 
-Body text reaches 12.97:1 on the canvas, which passes WCAG 2.1 AAA. Selected text reaches 9.15:1 on its oxidized teal selection wash (1.65:1 against the canvas). All six normal ANSI colors pass AA at 5.13:1 or higher, with a 40.9 degree minimum OKLCH hue separation. Top-bar accent (6.94:1) and muted icons (6.71:1) also pass AA on `dark_background`.
+Body text reaches 11.80:1 on the canvas, which passes WCAG 2.1 AAA. Selected text reaches 10.77:1 on its pale teal selection wash (1.29:1 against the canvas). All six normal ANSI colors pass AA at 5.07:1 or higher, with a 46.8 degree minimum OKLCH hue separation. They also stay apart in simulated red-green color blindness. Top-bar accent (4.95:1) and muted icons (4.93:1) also pass AA on `dark_background`.
 
 ### Surfaces, ink, and borders
 
 | Token | Use | Hex | OKLCH | On canvas | On bar | Artwork source |
 |---|---|---|---|---|---|---|
-| `background` | Main canvas | `#16201F` | `oklch(0.234 0.0144 188.6)` | 1.00:1 | 1.06:1 | Deep spruce shadow and teal steel |
-| `lighter_background` | Cards and tooltips | `#1E2B2A` | `oklch(0.277 0.0178 190.3)` | 1.14:1 | 1.21:1 | Shaded riveted hull panel |
-| `dark_background` | Top bar and Chromium frame | `#111A19` | `oklch(0.209 0.0133 187.7)` | 1.06:1 | 1.00:1 | Conifer canopy shadow (`#111E15`) |
-| `darker_background` | Tracks and recessed wells | `#0C1312` | `oklch(0.179 0.0109 185.5)` | 1.13:1 | 1.06:1 | Deep undercarriage shadow |
-| `selection` | Selected text and menu rows | `#2F4644` | `oklch(0.375 0.0288 189.2)` | 1.65:1 | 1.75:1 | Oxidized slate-teal hull shade |
-| `selection_foreground` | Text on a selection | `#F0F5F1` | `oklch(0.965 0.0075 151.9)` | 15.10:1 | 16.06:1 | Bright cumulus cloud crest |
-| `foreground` | Body text | `#DDE5DF` | `oklch(0.914 0.0117 153.7)` | 12.97:1 | 13.79:1 | Horizon haze and steam plume |
-| `bright_foreground` | Strong text | `#EEF3EF` | `oklch(0.959 0.0075 151.9)` | 14.84:1 | 15.77:1 | Sunlit cloud highlight |
-| `light_foreground` | Secondary text | `#C4D1CB` | `oklch(0.849 0.0163 166.6)` | 10.57:1 | 11.24:1 | Soft pale mist near horizon |
-| `muted` | Comments and dim labels | `#8EA49E` | `oklch(0.700 0.0261 177.3)` | 6.31:1 | 6.71:1 | Weathered steel and asphalt mist |
-| `accent` | Focus, cursor, and icons | `#E88B4D` | `oklch(0.724 0.1371 52.5)` | 6.53:1 | 6.94:1 | Slatted reactor furnace core (`#DD854E`) |
-| active border, start | Focused window | `#E88B4D` | `oklch(0.724 0.1371 52.5)` | 6.53:1 | 6.94:1 | Glowing furnace amber |
-| active border, end | Focused window | `#70B4B8` | `oklch(0.726 0.0691 200.5)` | 7.07:1 | 7.51:1 | Oxidized slate-teal hull |
-| inactive border | Other windows | `#384E4B` | `oklch(0.405 0.0282 187.4)` | 1.91:1 | 2.03:1 | Dark oxidized tank seam |
+| `background` | Main canvas | `#E4E8E2` | `oklch(0.926 0.0091 134.9)` | 1.00:1 | 1.13:1 | Low cloud over the ridge |
+| `lighter_background` | Cards and tooltips | `#F1F4EF` | `oklch(0.963 0.0073 132.4)` | 1.12:1 | 1.26:1 | Bright cloud crest |
+| `dark_background` | Top bar and Chromium frame | `#D5DCD6` | `oklch(0.887 0.0111 149.8)` | 1.13:1 | 1.00:1 | Shaded cloud base |
+| `darker_background` | Tracks and recessed wells | `#C3CDC7` | `oklch(0.839 0.0137 159.9)` | 1.32:1 | 1.17:1 | Grey cloud shadow |
+| `selection` | Selected text and menu rows | `#BFD0D2` | `oklch(0.845 0.0187 205.3)` | 1.29:1 | 1.14:1 | Pale haze on the horizon |
+| `selection_foreground` | Text on a selection | `#141D1C` | `oklch(0.222 0.0132 187.8)` | 13.86:1 | 12.30:1 | Deep spruce shadow |
+| `foreground` | Body text | `#1F2B29` | `oklch(0.277 0.0169 183.8)` | 11.80:1 | 10.47:1 | Shaded spruce branches |
+| `bright_foreground` | Strong text | `#141D1C` | `oklch(0.222 0.0132 187.8)` | 13.86:1 | 12.30:1 | Deep spruce shadow |
+| `light_foreground` | Secondary text | `#354643` | `oklch(0.378 0.0222 183.1)` | 8.03:1 | 7.13:1 | Spruce and shaded steel |
+| `muted` | Comments and dim labels | `#4C5E59` | `oklch(0.465 0.0235 176.5)` | 5.55:1 | 4.93:1 | Weathered steel and asphalt |
+| `accent` | Focus, cursor, and icons | `#96400F` | `oklch(0.480 0.1287 44.9)` | 5.58:1 | 4.95:1 | Rust beside the furnace grate |
+| active border, start | Focused window | `#C8622A` | `oklch(0.610 0.1465 46.3)` | 3.23:1 | 2.87:1 | Furnace glow |
+| active border, end | Focused window | `#3D878D` | `oklch(0.579 0.0736 202.5)` | 3.36:1 | 2.98:1 | Teal tower paint |
+| inactive border | Other windows | `#A3B4AE` | `oklch(0.755 0.0207 172.6)` | 1.75:1 | 1.55:1 | Pale tower paint |
 
 ### Semantic and ANSI 16 colors
 
 | Slot | Name | Hex | OKLCH | On canvas | On bar | Artwork source |
 |---|---|---|---|---|---|---|
-| `0` | Black | `#1E2B2A` | `oklch(0.277 0.0178 190.3)` | 1.14:1 | 1.21:1 | Deep shaded hull panel |
-| `1` | Red | `#D9715B` | `oklch(0.664 0.1351 33.2)` | 5.13:1 | 5.45:1 | Oxide-red hydraulic struts (`#A1756B`) |
-| `2` | Green | `#8EB36C` | `oklch(0.722 0.1051 131.0)` | 6.99:1 | 7.43:1 | Sunlit meadow and olive robot (`#8F8E46`) |
-| `3` | Yellow | `#D9BA63` | `oklch(0.798 0.1125 90.1)` | 8.85:1 | 9.41:1 | Far tower yellow warning band (`#E2DA9B`) |
-| `4` | Blue | `#6FA3D4` | `oklch(0.698 0.0912 247.8)` | 6.24:1 | 6.63:1 | Summer zenith sky (`#66A3D5`) |
-| `5` | Magenta | `#B484A8` | `oklch(0.672 0.0764 335.7)` | 5.40:1 | 5.74:1 | Warm rust and sky shadow mix |
-| `6` | Cyan | `#70B4B8` | `oklch(0.726 0.0691 200.5)` | 7.07:1 | 7.51:1 | Oxidized slate-teal hull (`#55737A`) |
-| `7` | White | `#C4D1CB` | `oklch(0.849 0.0163 166.6)` | 10.57:1 | 11.24:1 | Pale horizon cloud layer |
-| `8` | Bright black | `#7D938D` | `oklch(0.642 0.0253 177.2)` | 5.10:1 | 5.42:1 | Weathered barn wood and asphalt |
-| `9` | Bright red | `#E88B75` | `oklch(0.730 0.1187 34.2)` | 6.65:1 | 7.07:1 | Sunlit terracotta hydraulic joint |
-| `10` | Bright green | `#A8CC83` | `oklch(0.801 0.1051 129.8)` | 9.23:1 | 9.81:1 | Sunlit pasture grass tips |
-| `11` | Bright yellow | `#EAD07E` | `oklch(0.862 0.1060 92.4)` | 10.97:1 | 11.66:1 | Sunlit warning stripe highlight |
-| `12` | Bright blue | `#8FBAE6` | `oklch(0.774 0.0783 249.4)` | 8.20:1 | 8.72:1 | Mid-sky pale summer blue |
-| `13` | Bright magenta | `#CFA2C2` | `oklch(0.763 0.0680 337.0)` | 7.62:1 | 8.10:1 | Soft dusk-violet tint |
-| `14` | Bright cyan | `#8FD0D4` | `oklch(0.815 0.0660 200.8)` | 9.63:1 | 10.24:1 | Sunlit teal boiler dome |
-| `15` | Bright white | `#EEF3EF` | `oklch(0.959 0.0075 151.9)` | 14.84:1 | 15.77:1 | Bright cumulus peak (`#F2F3F4`) |
-| `orange` | Orange | `#E88B4D` | `oklch(0.724 0.1371 52.5)` | 6.53:1 | 6.94:1 | Glowing furnace slats (`#F9C182`) |
-| `brown` | Brown | `#B58B6D` | `oklch(0.669 0.0664 56.8)` | 5.46:1 | 5.80:1 | Rusted corrugated barn roof (`#966656`) |
+| `0` | Black | `#1F2B29` | `oklch(0.277 0.0169 183.8)` | 11.80:1 | 10.47:1 | Shaded spruce branches |
+| `1` | Red | `#842341` | `oklch(0.419 0.1328 6.4)` | 7.37:1 | 6.54:1 | Deepened from the rust-red legs |
+| `2` | Green | `#2D6D31` | `oklch(0.478 0.1132 144.7)` | 5.07:1 | 4.50:1 | Meadow grass in shade |
+| `3` | Yellow | `#6C4100` | `oklch(0.417 0.0913 68.2)` | 7.08:1 | 6.28:1 | Dry grass in shade |
+| `4` | Blue | `#2357AE` | `oklch(0.473 0.1499 260.2)` | 5.56:1 | 4.94:1 | Deepened from the summer sky |
+| `5` | Magenta | `#742985` | `oklch(0.432 0.1579 319.7)` | 7.06:1 | 6.27:1 | Chosen for contrast, not sampled |
+| `6` | Cyan | `#145861` | `oklch(0.424 0.0658 208.2)` | 6.52:1 | 5.79:1 | Shaded teal tower panel |
+| `7` | White | `#D5DCD6` | `oklch(0.887 0.0111 149.8)` | 1.13:1 | 1.00:1 | Shaded cloud base |
+| `8` | Bright black | `#4C5E59` | `oklch(0.465 0.0235 176.5)` | 5.55:1 | 4.93:1 | Weathered steel and asphalt |
+| `9` | Bright red | `#A93C5C` | `oklch(0.518 0.1450 5.6)` | 4.86:1 | 4.31:1 | Lightened from the rust-red legs |
+| `10` | Bright green | `#43874A` | `oklch(0.563 0.1153 146.0)` | 3.53:1 | 3.13:1 | Sunlit meadow grass |
+| `11` | Bright yellow | `#8F5F0C` | `oklch(0.525 0.1075 73.4)` | 4.45:1 | 3.95:1 | Sunlit dry grass |
+| `12` | Bright blue | `#4478CF` | `oklch(0.580 0.1453 260.1)` | 3.50:1 | 3.11:1 | Deepest sky blue |
+| `13` | Bright magenta | `#9449A8` | `oklch(0.537 0.1603 318.8)` | 4.48:1 | 3.98:1 | Chosen for contrast, not sampled |
+| `14` | Bright cyan | `#2F7986` | `oklch(0.536 0.0746 211.1)` | 4.03:1 | 3.58:1 | Teal tower paint |
+| `15` | Bright white | `#F1F4EF` | `oklch(0.963 0.0073 132.4)` | 1.12:1 | 1.26:1 | Bright cloud crest |
+| `orange` | Orange | `#96400F` | `oklch(0.480 0.1287 44.9)` | 5.58:1 | 4.95:1 | Rust beside the furnace grate |
+| `brown` | Brown | `#7F5945` | `oklch(0.499 0.0590 48.7)` | 4.96:1 | 4.40:1 | Barn timber and rust |
 
 ## What this theme includes
 
-A Marketplace install copies only the core theme files: `colors.toml`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`. Hearthstride is complete from those core files because Omarchy generates every app config from `colors.toml` and ships zero executable root configs.
+A Marketplace install copies only the core theme files: `colors.toml`, `light.mode`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`. Hearthstride is complete from those core files because Omarchy generates every app config from `colors.toml` and ships zero executable root configs.
 
 A direct Git install or clone also includes the color-only configs (`shell.toml`, `btop.theme`, `chromium.theme`) and the data-only `extras/` folder. All helper scripts and theme-set hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras), and those scripts download any extra files missing after a Marketplace install.
 
 | Path | Content |
 |---|---|
-| `colors.toml` | Core dark palette for Omarchy 4.6 (self-sufficient, zero denied root configs) |
+| `colors.toml` | Core light palette for Omarchy 4.6 (self-sufficient, zero denied root configs) |
+| `light.mode` | Marker file that sets light mode |
 | `shell.toml` | Omarchy Shell bar, launcher, menu, notification, tooltip, polkit, and lock colors |
-| `btop.theme` | Matching spruce-slate, verdigris teal, and furnace-amber gradients for btop |
-| `chromium.theme` | Browser frame color (`17,26,25`) matching `dark_background` |
+| `btop.theme` | Matching cloud, tower teal, and furnace rust gradients for btop |
+| `chromium.theme` | Browser frame color (`213,220,214`) matching `dark_background` |
 | `backgrounds/01-hearthstride.jpeg` | Primary wallpaper with the walking utility robot, 2720x1530 |
 | `backgrounds/02-hearthstride-no-robot.jpeg` | Alternate wallpaper without the robot, 2720x1530 |
 | `backgrounds/intros/01-hearthstride.mp4` | Animated walk-in intro for the primary wallpaper, 2560x1440, 24 fps, 8 seconds |

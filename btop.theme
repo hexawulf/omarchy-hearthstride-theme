@@ -1,97 +1,96 @@
-# Hearthstride (爐塔牧歌): btop dark theme
-# Deep spruce-slate canvas, cloud-mist ink, verdigris teal to sky blue telemetry,
-# and warning-band yellow to furnace amber and terracotta peak thresholds.
+# Hearthstride (爐塔牧歌): btop light theme
+# Sunlit cloud canvas, spruce ink, and furnace rust highlights.
 
 # Main background
-theme[main_bg]="#16201f"
+theme[main_bg]="#e4e8e2"
 
 # Main text color
-theme[main_fg]="#dde5df"
+theme[main_fg]="#1f2b29"
 
 # Title color for boxes
-theme[title]="#c4d1cb"
+theme[title]="#354643"
 
 # Highlight color for keyboard shortcuts
-theme[hi_fg]="#e88b4d"
+theme[hi_fg]="#96400f"
 
 # Background color of selected item in processes box
-theme[selected_bg]="#2f4644"
+theme[selected_bg]="#bfd0d2"
 
 # Foreground color of selected item in processes box
-theme[selected_fg]="#f0f5f1"
+theme[selected_fg]="#141d1c"
 
 # Color of inactive/disabled text
-theme[inactive_fg]="#8ea49e"
+theme[inactive_fg]="#4c5e59"
 
 # Color of text appearing on top of graphs
-theme[graph_text]="#c4d1cb"
+theme[graph_text]="#354643"
 
 # Background color of the percentage meters
-theme[meter_bg]="#111a19"
+theme[meter_bg]="#d5dcd6"
 
 # Misc colors for processes box
-theme[proc_misc]="#70b4b8"
+theme[proc_misc]="#145861"
 
 # CPU, Memory, Network, Proc box outline colors
-theme[cpu_box]="#e88b4d"
-theme[mem_box]="#70b4b8"
-theme[net_box]="#6fa3d4"
-theme[proc_box]="#8eb36c"
+theme[cpu_box]="#96400f"
+theme[mem_box]="#145861"
+theme[net_box]="#2357ae"
+theme[proc_box]="#2d6d31"
 
 # Box divider line and small boxes line color
-theme[div_line]="#384e4b"
+theme[div_line]="#a3b4ae"
 
 # Temperature graph color (meadow green -> warning yellow -> terracotta red)
-theme[temp_start]="#8eb36c"
-theme[temp_mid]="#d9ba63"
-theme[temp_end]="#d9715b"
+theme[temp_start]="#2d6d31"
+theme[temp_mid]="#6c4100"
+theme[temp_end]="#842341"
 
 # CPU graph colors (oxidized cyan -> zenith blue -> dusk magenta)
-theme[cpu_start]="#70b4b8"
-theme[cpu_mid]="#6fa3d4"
-theme[cpu_end]="#b484a8"
+theme[cpu_start]="#145861"
+theme[cpu_mid]="#2357ae"
+theme[cpu_end]="#742985"
 
 # Mem/Disk free meter (meadow green -> oxidized cyan -> zenith blue)
-theme[free_start]="#8eb36c"
-theme[free_mid]="#70b4b8"
-theme[free_end]="#6fa3d4"
+theme[free_start]="#2d6d31"
+theme[free_mid]="#145861"
+theme[free_end]="#2357ae"
 
 # Mem/Disk cached meter (zenith blue -> dusk magenta -> warning yellow)
-theme[cached_start]="#6fa3d4"
-theme[cached_mid]="#b484a8"
-theme[cached_end]="#d9ba63"
+theme[cached_start]="#2357ae"
+theme[cached_mid]="#742985"
+theme[cached_end]="#6c4100"
 
 # Mem/Disk available meter (bright meadow -> bright cyan -> bright sky)
-theme[available_start]="#a8cc83"
-theme[available_mid]="#8fd0d4"
-theme[available_end]="#8fbae6"
+theme[available_start]="#43874a"
+theme[available_mid]="#2f7986"
+theme[available_end]="#4478cf"
 
 # Mem/Disk used meter (warning yellow -> furnace amber -> terracotta red)
-theme[used_start]="#d9ba63"
-theme[used_mid]="#e88b4d"
-theme[used_end]="#d9715b"
+theme[used_start]="#6c4100"
+theme[used_mid]="#96400f"
+theme[used_end]="#842341"
 
 # Download graph colors (oxidized cyan -> zenith blue -> dusk magenta)
-theme[download_start]="#70b4b8"
-theme[download_mid]="#6fa3d4"
-theme[download_end]="#b484a8"
+theme[download_start]="#145861"
+theme[download_mid]="#2357ae"
+theme[download_end]="#742985"
 
 # Upload graph colors (barn timber -> furnace amber -> warning yellow)
-theme[upload_start]="#b58b6d"
-theme[upload_mid]="#e88b4d"
-theme[upload_end]="#d9ba63"
+theme[upload_start]="#7f5945"
+theme[upload_mid]="#96400f"
+theme[upload_end]="#6c4100"
 
 # Process box color gradient for threads, mem and cpu usage
-theme[process_start]="#70b4b8"
-theme[process_mid]="#d9ba63"
-theme[process_end]="#d9715b"
+theme[process_start]="#145861"
+theme[process_mid]="#6c4100"
+theme[process_end]="#842341"
 
 # Graph gradient colors (spruce slate through oxidized teal to furnace amber)
-theme[gradient_color_0]="#16201f"
-theme[gradient_color_1]="#1e2b2a"
-theme[gradient_color_2]="#2f4644"
-theme[gradient_color_3]="#384e4b"
-theme[gradient_color_4]="#70b4b8"
-theme[gradient_color_5]="#6fa3d4"
-theme[gradient_color_6]="#e88b4d"
-theme[gradient_color_7]="#d9715b"
+theme[gradient_color_0]="#e4e8e2"
+theme[gradient_color_1]="#f1f4ef"
+theme[gradient_color_2]="#bfd0d2"
+theme[gradient_color_3]="#a3b4ae"
+theme[gradient_color_4]="#145861"
+theme[gradient_color_5]="#2357ae"
+theme[gradient_color_6]="#96400f"
+theme[gradient_color_7]="#842341"

@@ -1,43 +1,43 @@
-# Hearthstride (爐塔牧歌) — Omarchy Linux 4.6 Dark Palette
-# Weathered oxidized-teal reactor towers, glowing amber furnace grates,
-# terracotta struts, spruce shadows, and Nordic meadow tones.
+# Hearthstride (爐塔牧歌): light theme for Omarchy 4.6
+# Sunlit cloud canvas, spruce ink, furnace rust accent,
+# and pale teal selections from the tower paint.
 
-mode = "dark"
+mode = "light"
 
-accent = "#e88b4d"
-selection = "#2f4644"
-selection_foreground = "#f0f5f1"
-muted = "#8ea49e"
+accent = "#96400f"
+selection = "#bfd0d2"
+selection_foreground = "#141d1c"
+muted = "#4c5e59"
 
-hyprland_active_border = "rgba(e88b4dee) rgba(70b4b8ee) 45deg"
-hyprland_inactive_border = "rgba(384e4bcc)"
+hyprland_active_border = "rgba(c8622aee) rgba(3d878dee) 45deg"
+hyprland_inactive_border = "rgba(a3b4aecc)"
 
-background = "#16201f"
-dark_background = "#111a19"
-darker_background = "#0c1312"
-lighter_background = "#1e2b2a"
+background = "#e4e8e2"
+dark_background = "#d5dcd6"
+darker_background = "#c3cdc7"
+lighter_background = "#f1f4ef"
 
-foreground = "#dde5df"
-dark_foreground = "#8ea49e"
-light_foreground = "#c4d1cb"
-bright_foreground = "#eef3ef"
+foreground = "#1f2b29"
+dark_foreground = "#4c5e59"
+light_foreground = "#354643"
+bright_foreground = "#141d1c"
 
-red = "#d9715b"
-yellow = "#d9ba63"
-orange = "#e88b4d"
-green = "#8eb36c"
-cyan = "#70b4b8"
-blue = "#6fa3d4"
-magenta = "#b484a8"
-brown = "#b58b6d"
+red = "#842341"
+yellow = "#6c4100"
+orange = "#96400f"
+green = "#2d6d31"
+cyan = "#145861"
+blue = "#2357ae"
+magenta = "#742985"
+brown = "#7f5945"
 
-bright_red = "#e88b75"
-bright_yellow = "#ead07e"
-bright_green = "#a8cc83"
-bright_cyan = "#8fd0d4"
-bright_blue = "#8fbae6"
-bright_magenta = "#cfa2c2"
+bright_red = "#a93c5c"
+bright_yellow = "#8f5f0c"
+bright_green = "#43874a"
+bright_cyan = "#2f7986"
+bright_blue = "#4478cf"
+bright_magenta = "#9449a8"
 
-icon_mark = "#70b4b8"
-splash_accent = "#e88b4d"
-splash_foreground = "#dde5df"
+icon_mark = "#2f7986"
+splash_accent = "#96400f"
+splash_foreground = "#1f2b29"
