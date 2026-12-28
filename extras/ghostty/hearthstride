@@ -1,0 +1,35 @@
+# Hearthstride (爐塔牧歌) — Standalone Theme for Ghostty
+# Install:
+#   mkdir -p ~/.config/ghostty/themes
+#   cp extras/ghostty/hearthstride ~/.config/ghostty/themes/hearthstride
+# Activate in ~/.config/ghostty/config:
+#   theme = hearthstride
+
+background = #16201F
+foreground = #DDE5DF
+
+cursor-color = #E88B4D
+cursor-text = #111A19
+
+selection-background = #2F4644
+selection-foreground = #F0F5F1
+
+split-divider-color = #384E4B
+
+palette = 0=#1E2B2A
+palette = 1=#D9715B
+palette = 2=#8EB36C
+palette = 3=#D9BA63
+palette = 4=#6FA3D4
+palette = 5=#B484A8
+palette = 6=#70B4B8
+palette = 7=#C4D1CB
+
+palette = 8=#7D938D
+palette = 9=#E88B75
+palette = 10=#A8CC83
+palette = 11=#EAD07E
+palette = 12=#8FBAE6
+palette = 13=#CFA2C2
+palette = 14=#8FD0D4
+palette = 15=#EEF3EF

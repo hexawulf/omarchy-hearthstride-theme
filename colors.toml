@@ -1,0 +1,43 @@
+# Hearthstride (爐塔牧歌) — Omarchy Linux 4.6 Dark Palette
+# Weathered oxidized-teal reactor towers, glowing amber furnace grates,
+# terracotta struts, spruce shadows, and Nordic meadow tones.
+
+mode = "dark"
+
+accent = "#e88b4d"
+selection = "#2f4644"
+selection_foreground = "#f0f5f1"
+muted = "#8ea49e"
+
+hyprland_active_border = "rgba(e88b4dee) rgba(70b4b8ee) 45deg"
+hyprland_inactive_border = "rgba(384e4bcc)"
+
+background = "#16201f"
+dark_background = "#111a19"
+darker_background = "#0c1312"
+lighter_background = "#1e2b2a"
+
+foreground = "#dde5df"
+dark_foreground = "#8ea49e"
+light_foreground = "#c4d1cb"
+bright_foreground = "#eef3ef"
+
+red = "#d9715b"
+yellow = "#d9ba63"
+orange = "#e88b4d"
+green = "#8eb36c"
+cyan = "#70b4b8"
+blue = "#6fa3d4"
+magenta = "#b484a8"
+brown = "#b58b6d"
+
+bright_red = "#e88b75"
+bright_yellow = "#ead07e"
+bright_green = "#a8cc83"
+bright_cyan = "#8fd0d4"
+bright_blue = "#8fbae6"
+bright_magenta = "#cfa2c2"
+
+icon_mark = "#70b4b8"
+splash_accent = "#e88b4d"
+splash_foreground = "#dde5df"
