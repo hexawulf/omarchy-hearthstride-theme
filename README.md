@@ -2,14 +2,14 @@
 
 # Hearthstride — 爐塔牧歌
 
-A dark [Omarchy Linux](https://omarchy.org/) 4.6 theme built from a weathered teal and glowing amber pasture scene. It ships native `colors.toml` support, two wallpaper variants, a standalone [Ghostty](https://ghostty.org/) theme, a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite, and 60 fps ease-out zoom intros.
+A dark [Omarchy Linux](https://omarchy.org/) 4.6 theme built from a weathered teal and glowing amber pasture scene. It ships native `colors.toml` support, two wallpaper variants, a walk-in intro and animated loop, a standalone [Ghostty](https://ghostty.org/) theme, and a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite.
 
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-E88B4D?style=flat-square&labelColor=111A19)](https://omarchy.org/)
 [![Dark Mode](https://img.shields.io/badge/Mode-Dark-70B4B8?style=flat-square&labelColor=111A19)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-8EB36C?style=flat-square&labelColor=111A19)](#color-palette)
 [![Ghostty Extra](https://img.shields.io/badge/Ghostty-Extra-6FA3D4?style=flat-square&labelColor=111A19)](#ghostty-theme)
 [![Fastfetch Extra](https://img.shields.io/badge/Fastfetch-Extra-D9BA63?style=flat-square&labelColor=111A19)](#fastfetch-layout)
-[![FFmpeg Zoom Effect](https://img.shields.io/badge/FFmpeg-Zoom%20Effect-D9715B?style=flat-square&labelColor=111A19)](#zoom-intros-and-wallpapers)
+[![Walk-In Intro & Loop](https://img.shields.io/badge/Wallpaper-Walk--In%20%26%20Loop-D9715B?style=flat-square&labelColor=111A19)](#animated-intro-loop-and-wallpapers)
 [![MIT License](https://img.shields.io/badge/License-MIT-8EA49E?style=flat-square&labelColor=111A19)](LICENSE)
 
 </div>
@@ -30,20 +30,38 @@ Every morning at nine, a small green utility robot leaves the road bend. It carr
 |---|---|
 | ![Ghostty coding workspace](screenshots/ghostty-coding.png) | ![Tiled workflow with Omarchy menu](screenshots/workflow-tiled.png) |
 
-### Zoom intros and wallpapers
+### Animated intro, loop, and wallpapers
 
-This theme includes two matching 2720x1530 wallpapers and two matching 60 fps zoom intros:
+This theme includes two matching 2720x1530 wallpapers with paired motion clips:
 
-- `backgrounds/01-hearthstride.jpeg` shows the walking utility robot on the county road, paired with `backgrounds/intros/01-hearthstride.mp4`.
-- `backgrounds/02-hearthstride-no-robot.jpeg` omits the robot for a quiet pasture composition, paired with `backgrounds/intros/02-hearthstride-no-robot.mp4`.
+- `backgrounds/01-hearthstride.jpeg` pairs with a walk-in intro (`backgrounds/intros/01-hearthstride.mp4`, 2560x1440, `24 fps`, `8 seconds`, no audio). The utility robot walks up the empty road into place. Then the intro hands off to an animated loop (`backgrounds/loops/01-hearthstride.mp4`, 2560x1440, `24 fps`, `8 seconds`, no audio). White steam drifts from the near vent pipe, furnace grates pulse softly, black birds glide between the towers, and the robot looks up from its planted stance.
+- `backgrounds/02-hearthstride-no-robot.jpeg` omits the robot for a quiet pasture composition and pairs with a 60 fps Lanczos ease-out zoom intro (`backgrounds/intros/02-hearthstride-no-robot.mp4`, 2560x1440, `5 seconds`, no audio).
 
-Each 5 second intro renders at 2560x1440 (`60 fps`, no audio) with a 3x supersampled Lanczos cubic ease-out curve. The final frame matches its static wallpaper, so the handoff has no visible jump. Press `Super + Ctrl + Space` or run `omarchy theme bg next` to switch between the two wallpapers.
+Press `Super + Ctrl + Space` or run `omarchy theme bg next` to switch between the two wallpapers. You can [toggle the animated wallpaper off or on](#toggle-the-animated-wallpaper-on-or-off) with one command.
 
-![Hearthstride 60 fps ease-out zoom intro preview](screenshots/zoom-preview.webp)
+![Hearthstride animated wallpaper loop preview](screenshots/loop-preview.webp)
 
 ### Palette card
 
 ![Hearthstride palette card](screenshots/palette.png)
+
+## Toggle the animated wallpaper on or off
+
+Copy one of these commands into a terminal. You do not need to download anything first.
+
+**Off** (show the still wallpaper):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s off
+```
+
+**On** (play the animated wallpaper again):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/hexawulf/omarchy-theme-extras/main/loop.sh | bash -s on
+```
+
+The switch works for every Omarchy theme with an animated wallpaper. It stays set after a restart, a theme change, or a theme update. The intro still plays once.
 
 ## Color palette
 
@@ -95,7 +113,7 @@ Body text reaches 12.97:1 on the canvas, which passes WCAG 2.1 AAA. Selected tex
 
 ## What this theme includes
 
-A Marketplace install copies only the core theme files: `colors.toml`, `backgrounds/`, `backgrounds/intros/`, `preview.png`, `README.md`, and `LICENSE`. Hearthstride is complete from those core files because Omarchy generates every app config from `colors.toml` and ships zero executable root configs.
+A Marketplace install copies only the core theme files: `colors.toml`, `backgrounds/`, `backgrounds/intros/`, `backgrounds/loops/`, `preview.png`, `README.md`, and `LICENSE`. Hearthstride is complete from those core files because Omarchy generates every app config from `colors.toml` and ships zero executable root configs.
 
 A direct Git install or clone also includes the color-only configs (`shell.toml`, `btop.theme`, `chromium.theme`) and the data-only `extras/` folder. All helper scripts and theme-set hooks live in [omarchy-theme-extras](https://github.com/hexawulf/omarchy-theme-extras), and those scripts download any extra files missing after a Marketplace install.
 
@@ -107,12 +125,13 @@ A direct Git install or clone also includes the color-only configs (`shell.toml`
 | `chromium.theme` | Browser frame color (`17,26,25`) matching `dark_background` |
 | `backgrounds/01-hearthstride.jpeg` | Primary wallpaper with the walking utility robot, 2720x1530 |
 | `backgrounds/02-hearthstride-no-robot.jpeg` | Alternate wallpaper without the robot, 2720x1530 |
-| `backgrounds/intros/01-hearthstride.mp4` | 60 fps ease-out zoom intro for the primary wallpaper, 2560x1440, 5 seconds |
+| `backgrounds/intros/01-hearthstride.mp4` | Animated walk-in intro for the primary wallpaper, 2560x1440, 24 fps, 8 seconds |
 | `backgrounds/intros/02-hearthstride-no-robot.mp4` | 60 fps ease-out zoom intro for the robot-free wallpaper, 2560x1440, 5 seconds |
+| `backgrounds/loops/01-hearthstride.mp4` | Animated wallpaper loop, 2560x1440, 24 fps, 8 seconds |
 | `preview.png` | Desktop hero preview for Omarchy Marketplace |
 | `extras/ghostty/hearthstride` | Standalone Ghostty 16-color theme with 1:1 parity to `colors.toml` |
 | `extras/fastfetch/` | Full and compact 36x32 pixel-art Fastfetch layouts (data files only) |
-| `screenshots/` | Desktop hero, coding, tiled workflow, zoom WebP preview, and 1920x1080 palette card |
+| `screenshots/` | Desktop hero, coding, tiled workflow, loop and zoom WebP previews, and palette card |
 
 ## Install
 
@@ -173,9 +192,9 @@ For smaller terminals (61 columns by 18 rows), add `--compact`:
 
 The script saves your existing layout as `default.jsonc` and restores it when you switch to another theme.
 
-#### Zoom intros
+#### Animated intro and loop
 
-Omarchy plays the matching intro video in `backgrounds/intros/` on login and theme switches. You do not need an install step. To render a 4K intro instead, run:
+Omarchy plays `backgrounds/intros/01-hearthstride.mp4` on login and theme switches, then hands off to `backgrounds/loops/01-hearthstride.mp4`. You do not need an install step. To render a 60 fps camera zoom intro instead, run:
 
 ```bash
 ./render-intro.sh hearthstride --res 3840x2160
@@ -193,5 +212,7 @@ To disable all Omarchy intros, run `omarchy theme bg intro disable`.
 ## Credits and license
 
 Artwork: `Hearthstride / 爐塔牧歌` (`backgrounds/01-hearthstride.jpeg` and `backgrounds/02-hearthstride-no-robot.jpeg`).
+
+Google Veo 3.1 generated the 1080p walk-in and loop motion clips from the artwork, composited onto native 2560x1440 Lanczos plates with optical-flow soft-landing and loop blending.
 
 Created by **Erling Wulf Weinreich (0xWulf)** (`dev@0xwulf.dev`) for [Omarchy Linux](https://omarchy.org), [Ghostty](https://ghostty.org), and [Fastfetch](https://github.com/fastfetch-cli/fastfetch). Licensed under the [MIT License](LICENSE).
