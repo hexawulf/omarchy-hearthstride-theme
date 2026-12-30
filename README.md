@@ -4,6 +4,8 @@
 
 A light [Omarchy Linux](https://omarchy.org/) 4.6 theme built from a summer pasture with weathered teal towers and glowing furnaces. It ships native `colors.toml` support, two wallpaper variants, a walk-in intro and animated loop, a standalone [Ghostty](https://ghostty.org/) theme, and a custom [Fastfetch](https://github.com/fastfetch-cli/fastfetch) pixel-art sprite.
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/hearthstride)
+
 [![Omarchy 4.6](https://img.shields.io/badge/Omarchy-4.6-96400F?style=flat-square&labelColor=1F2B29)](https://omarchy.org/)
 [![Light Mode](https://img.shields.io/badge/Mode-Light-145861?style=flat-square&labelColor=1F2B29)](#color-palette)
 [![WCAG 2.1 AAA](https://img.shields.io/badge/WCAG%202.1-AAA%20text-2D6D31?style=flat-square&labelColor=1F2B29)](#color-palette)
